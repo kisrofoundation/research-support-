@@ -1,1 +1,186 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research Support | Kisro Foundation</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #263445;
+  line-height: 1.7;
+}
+header {
+  background: #102b50;
+  color: white;
+  text-align: center;
+  padding: 45px 18px;
+}
+header h1 {font-size: 32px; margin: 0;}
+header p {font-size: 17px;}
+main {
+  max-width: 850px;
+  margin: 25px auto;
+  padding: 20px;
+}
+section {
+  background: white;
+  padding: 25px;
+  margin-bottom: 22px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px #00000010;
+}
+h2 {color: #153d68;}
+.support {
+  text-align: center;
+  background: #eaf2ff;
+}
+.upi {
+  font-size: 21px;
+  font-weight: bold;
+  color: #123e70;
+  overflow-wrap: anywhere;
+}
+button, .pay {
+  display: inline-block;
+  background: #1768b3;
+  color: white;
+  padding: 12px 22px;
+  border: 0;
+  border-radius: 7px;
+  text-decoration: none;
+  font-size: 16px;
+  margin: 8px 4px;
+  cursor: pointer;
+}
+footer {
+  text-align: center;
+  background: #102b50;
+  color: white;
+  padding: 22px;
+}
+.note {font-size: 14px; color: #586777;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>KISRO FOUNDATION</h1>
+<p>Supporting Independent Scientific Research</p>
+</header>
+
+<main>
+
+<section>
+<h2>About Kisro Foundation</h2>
+<p>
+Kisro Foundation supports independent scientific
+research, scientific exploration and the development
+of new ideas about the universe.
+</p>
+<p>
+Our research interests include astronomy, astrophysics,
+cosmology, celestial mechanics and the fundamental
+structure of the universe.
+</p>
+</section>
+
+<section>
+<h2>Research Support</h2>
+<p>
+Independent research requires time, resources and
+dedication. Voluntary contributions can help support
+research documentation, publication, educational
+materials and scientific communication.
+</p>
+<p>
+We welcome voluntary support from individuals who
+are interested in encouraging independent research.
+</p>
+</section>
+
+<section class="support">
+<h2>Support Our Research</h2>
+<p>Indian UPI Payment</p>
+
+<p class="upi" id="upi">snuzify990@ibl</p>
+
+<button onclick="copyUPI()">Copy UPI ID</button>
+
+<br>
+
+<a class="pay"
+href="upi://pay?pa=snuzify990@ibl&pn=Kisro%20Foundation&cu=INR">
+Pay Using UPI
+</a>
+
+<p class="note">
+You can use your UPI-enabled payment application.
+Please verify the recipient name and payment details
+before confirming any transaction.
+</p>
+</section>
+
+<section>
+<h2>Research Areas</h2>
+<ul>
+<li>Astronomy and Astrophysics</li>
+<li>Cosmology and the Universe</li>
+<li>Planetary Systems and Celestial Mechanics</li>
+<li>Dilaso Spiral Wave Force (DSWF) – Proposed Hypothesis</li>
+<li>Cosmic Field Research and Theoretical Studies</li>
+</ul>
+</section>
+
+<section>
+<h2>Scientific Responsibility</h2>
+<p>
+Some research concepts presented by the independent
+researcher are theoretical hypotheses and have not
+yet been experimentally confirmed.
+They are intended to encourage further scientific
+investigation and critical examination.
+</p>
+</section>
+
+<section>
+<h2>Author and Researcher</h2>
+<p><strong>Dineshkumar Lalgi</strong></p>
+<p>Independent Researcher – Space Science</p>
+<p>Associated with Kisro Foundation</p>
+</section>
+
+<section>
+<h2>International Research Support</h2>
+<p>
+International supporters may contact the organisation
+through its official communication channels to discuss
+appropriate and lawful methods of support.
+</p>
+<p class="note">
+No international payment facility is claimed on this
+page at present.
+</p>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 Kisro Foundation</p>
+<p>Independent Research • Scientific Exploration • Knowledge</p>
+</footer>
+
+<script>
+function copyUPI() {
+  navigator.clipboard.writeText(
+    document.getElementById("upi").innerText
+  ).then(() => alert("UPI ID copied"));
+}
+</script>
+
+</body>
+</html>
+
