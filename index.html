@@ -4,63 +4,104 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Research Support | Kisro Foundation</title>
+
+<title>Kisro Foundation | Research Support</title>
+
 <style>
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: #f4f7fb;
+  background: #f1f6fc;
   color: #263445;
   line-height: 1.7;
 }
+
 header {
-  background: #102b50;
+  background: #082f55;
   color: white;
   text-align: center;
-  padding: 45px 18px;
+  padding: 55px 15px;
 }
-header h1 {font-size: 32px; margin: 0;}
-header p {font-size: 17px;}
+
+header h1 {
+  font-size: 36px;
+  margin: 0;
+}
+
+header p {
+  font-size: 19px;
+}
+
 main {
   max-width: 850px;
   margin: 25px auto;
   padding: 20px;
 }
 
-
-
-h2 {color: #153d68;}
-.support {
-  text-align: center;
-  background: #eaf2ff;
+section {
+  background: white;
+  padding: 30px;
+  margin-bottom: 25px;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px #0000000d;
 }
+
+h2 {
+  color: #124b75;
+}
+
+.support {
+  background: #e5f1ff;
+  text-align: center;
+}
+
+.qr {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+  border-radius: 10px;
+}
+
 .upi {
-  font-size: 21px;
+  font-size: 23px;
   font-weight: bold;
-  color: #123e70;
+  color: #064675;
   overflow-wrap: anywhere;
 }
-button, .pay {
+
+.btn {
   display: inline-block;
-  background: #1768b3;
+  background: #0879bd;
   color: white;
-  padding: 12px 22px;
-  border: 0;
-  border-radius: 7px;
+  padding: 14px 25px;
+  margin: 8px;
+  border-radius: 9px;
   text-decoration: none;
-  font-size: 16px;
-  margin: 8px 4px;
+  border: none;
+  font-size: 17px;
   cursor: pointer;
 }
-footer {
-  text-align: center;
-  background: #102b50;
-  color: white;
-  padding: 22px;
+
+.btn:hover {
+  background: #075b91;
 }
-.note {font-size: 14px; color: #586777;}
+
+footer {
+  background: #082f55;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
 </style>
 </head>
+
 <body>
 
 <header>
@@ -72,116 +113,115 @@ footer {
 
 <section>
 <h2>About Kisro Foundation</h2>
+
 <p>
 Kisro Foundation supports independent scientific
 research, scientific exploration and the development
 of new ideas about the universe.
 </p>
+
 <p>
-Our research interests include astronomy, astrophysics,
-cosmology, celestial mechanics and the fundamental
-structure of the universe.
+Our research interests include astronomy,
+astrophysics, cosmology, celestial mechanics and
+the fundamental structure of the universe.
 </p>
 </section>
 
 <section>
-<h2>Research Support</h2>
+<h2>Our Mission</h2>
+
 <p>
-Independent research requires time, resources and
-dedication. Voluntary contributions can help support
-research documentation, publication, educational
-materials and scientific communication.
+Our mission is to encourage independent scientific
+thinking, research documentation, publication,
+educational materials and scientific communication.
 </p>
+
 <p>
-We welcome voluntary support from individuals who
-are interested in encouraging independent research.
+We welcome voluntary support from individuals
+interested in encouraging independent research.
 </p>
 </section>
 
 <section class="support">
+
 <h2>Support Our Research</h2>
 
 <p>Indian UPI Payment</p>
 
-<img src="upi-qr.jpg"
+<img
+src="upi-qr.jpg"
 alt="Kisro Foundation UPI QR Code"
-style="width:100%;max-width:320px;height:auto;">
+class="qr"
+>
 
-<p class="upi" id="upi">9327454975@ibl</p>
+<p class="upi">9327454975@ibl</p>
 
-<button onclick="copyUPI()">Copy UPI ID</button>
+<button class="btn"
+onclick="copyUPI()">
+Copy UPI ID
+</button>
 
 <br>
 
-<a class="pay"
-href="upi://pay?pa=9327454975@ibl&pn=DINESHKUMAR%20LALGI&cu=INR">
+<a class="btn"
+href="upi://pay?pa=9327454975@ibl&amp;pn=DINESHKUMAR%20LALGI&amp;cu=INR">
 Pay Using UPI
 </a>
 
 <p>
-Please scan the QR code or use the UPI payment option.
-Verify the recipient name before confirming payment.
+Scan the QR code using your UPI payment application.
+Please verify the recipient name and payment details
+before confirming any transaction.
 </p>
-</section>
 
+</section>
 
 <section>
 <h2>Research Areas</h2>
+
 <ul>
 <li>Astronomy and Astrophysics</li>
 <li>Cosmology and the Universe</li>
 <li>Planetary Systems and Celestial Mechanics</li>
 <li>Dilaso Spiral Wave Force (DSWF) – Proposed Hypothesis</li>
-<li>Cosmic Field Research and Theoretical Studies</li>
+<li>Cosmic Field Research</li>
+<li>Black Hole Formation Hypotheses</li>
 </ul>
 </section>
 
 <section>
-<h2>Scientific Responsibility</h2>
-<p>
-Some research concepts presented by the independent
-researcher are theoretical hypotheses and have not
-yet been experimentally confirmed.
-They are intended to encourage further scientific
-investigation and critical examination.
-</p>
-</section>
+<h2>Researcher</h2>
 
-<section>
-<h2>Author and Researcher</h2>
 <p><strong>Dineshkumar Lalgi</strong></p>
-<p>Independent Researcher – Space Science</p>
-<p>Associated with Kisro Foundation</p>
-</section>
 
-<section>
-<h2>International Research Support</h2>
+<p>Independent Researcher</p>
+<p>Kisro Foundation</p>
+
 <p>
-International supporters may contact the organisation
-through its official communication channels to discuss
-appropriate and lawful methods of support.
-</p>
-<p class="note">
-No international payment facility is claimed on this
-page at present.
+Research interests: Space Science, Astronomy,
+Astrophysics and Cosmology.
 </p>
 </section>
 
 </main>
 
 <footer>
+<p>Kisro Foundation</p>
+<p>Supporting Independent Scientific Research</p>
 <p>© 2026 Kisro Foundation</p>
-<p>Independent Research • Scientific Exploration • Knowledge</p>
 </footer>
 
 <script>
 function copyUPI() {
-  navigator.clipboard.writeText(
-    document.getElementById("upi").innerText
-  ).then(() => alert("UPI ID copied"));
+  navigator.clipboard.writeText("9327454975@ibl")
+  .then(function() {
+    alert("UPI ID copied successfully!");
+  })
+  .catch(function() {
+    alert("Please copy UPI ID manually: 9327454975@ibl");
+  });
 }
 </script>
 
 </body>
 </html>
-
